@@ -1,0 +1,6 @@
+[submodule "blasfeo"]
+	path = blasfeo
+	url = https://github.com/giaf/blasfeo.git
+[submodule "fatrop"]
+	path = fatrop
+	url = https://github.com/meco-group/fatrop.git
